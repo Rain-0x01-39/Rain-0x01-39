@@ -5,11 +5,11 @@
 ![GitHub Stats](./profile/stats.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-90%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-91%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-42%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-44%20hrs%2013%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-64.16%20thousand%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-64.81%20thousand%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
 **🐱 我的 GitHub 数据** 
 
@@ -26,21 +26,21 @@
 **我是夜猫 🦉** 
 
 ```text
-🌞 早晨                     91 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.42 % 
-🌆 白天                     270 commits         ████████░░░░░░░░░░░░░░░░░   33.88 % 
-🌃 傍晚                     424 commits         █████████████░░░░░░░░░░░░   53.20 % 
-🌙 晚上                     12 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
+🌞 早晨                     97 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
+🌆 白天                     282 commits         ████████░░░░░░░░░░░░░░░░░   33.85 % 
+🌃 傍晚                     442 commits         █████████████░░░░░░░░░░░░   53.06 % 
+🌙 晚上                     12 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
 ```
 📅 **星期日 时的我最有干劲** 
 
 ```text
-星期一                      87 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
-星期二                      151 commits         █████░░░░░░░░░░░░░░░░░░░░   18.95 % 
-星期三                      61 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 % 
-星期四                      25 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.14 % 
-星期五                      40 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
-星期六                      165 commits         █████░░░░░░░░░░░░░░░░░░░░   20.70 % 
-星期日                      268 commits         ████████░░░░░░░░░░░░░░░░░   33.63 % 
+星期一                      93 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
+星期二                      157 commits         █████░░░░░░░░░░░░░░░░░░░░   18.85 % 
+星期三                      61 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+星期四                      25 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
+星期五                      40 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
+星期六                      171 commits         █████░░░░░░░░░░░░░░░░░░░░   20.53 % 
+星期日                      286 commits         █████████░░░░░░░░░░░░░░░░   34.33 % 
 ```
 
 
@@ -50,45 +50,45 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Python                   1 hr 1 min          ███████████░░░░░░░░░░░░░░   43.84 % 
-Other                    46 mins             ████████░░░░░░░░░░░░░░░░░   32.67 % 
-Markdown                 27 mins             █████░░░░░░░░░░░░░░░░░░░░   19.81 % 
-Git Config               5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Python                   2 hrs 2 mins        ██████████████░░░░░░░░░░░   56.55 % 
+Other                    46 mins             █████░░░░░░░░░░░░░░░░░░░░   21.28 % 
+Markdown                 27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
+CSV                      9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
+Git Config               7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
 
 🔥 编辑器: 
-VS Code                  1 hr 34 mins        █████████████████░░░░░░░░   66.64 % 
-Opencode Cli             28 mins             █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
-OpenCode                 18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
+VS Code                  2 hrs 7 mins        ███████████████░░░░░░░░░░   58.71 % 
+Opencode Cli             47 mins             ██████░░░░░░░░░░░░░░░░░░░   22.00 % 
+OpenCode                 41 mins             █████░░░░░░░░░░░░░░░░░░░░   19.29 % 
 
 💻 操作系统: 
-Windows                  2 hrs 21 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 36 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 15 mins (95.7%)
+⏱ AI Coding Time: 3 hrs 10 mins (87.9%)
 
-✍️ 104 lines written by AI, 1 lines written by hand (99.05% AI-written)
+✍️ 171 lines written by AI, 2 lines written by hand (98.84% AI-written)
 
-🔤 858,692 Input Tokens, 90,386 Output Tokens
+🔤 1,094,104 Input Tokens, 133,496 Output Tokens
 
-💵 $15.57 Estimated AI Cost This Week
+💵 $19.93 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 40 AI Prompts
+🧠 13 AI Sessions, 52 AI Prompts
 
-MiMo                     74 lines            █████████████████░░░░░░░░   68.52 % 
-GLM                      21 lines            █████░░░░░░░░░░░░░░░░░░░░   19.44 % 
-Opencode-Cli             13 lines            ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
+Opencode-Cli             80 lines            ███████████░░░░░░░░░░░░░░   45.71 % 
+MiMo                     74 lines            ███████████░░░░░░░░░░░░░░   42.29 % 
+GLM                      21 lines            ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.05% of written lines came from AI
-📝 Concise Prompter — average 162 characters per prompt
+🤖 AI-Driven — 98.84% of written lines came from AI
+📝 Concise Prompter — average 134 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 1.79% of changed lines were hand-edited
+🚀 High AI Trust — 1.67% of changed lines were hand-edited
 ```
 
 **我最常使用 Python** 
@@ -108,5 +108,5 @@ Inno Setup               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Rain-0x01-39/Rain-0x01-39/main/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 08:43:36 UTC
+ Last Updated on 02/12/2026 15:20:52 UTC
 <!--END_SECTION:waka-->
