@@ -15,7 +15,7 @@
 
 > 📦  使用了 215.2 kB GitHub 存储空间 
  > 
-> 🏆 204 个贡献，在 2026 年
+> 🏆 205 个贡献，在 2026 年
  > 
 > 🚫 不开放招聘
  > 
@@ -26,21 +26,21 @@
 **我是夜猫 🦉** 
 
 ```text
-🌞 早晨                     98 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
-🌆 白天                     284 commits         ████████░░░░░░░░░░░░░░░░░   33.77 % 
-🌃 傍晚                     447 commits         █████████████░░░░░░░░░░░░   53.15 % 
+🌞 早晨                     98 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
+🌆 白天                     285 commits         ████████░░░░░░░░░░░░░░░░░   33.85 % 
+🌃 傍晚                     447 commits         █████████████░░░░░░░░░░░░   53.09 % 
 🌙 晚上                     12 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
 ```
 📅 **星期日 时的我最有干劲** 
 
 ```text
-星期一                      94 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
-星期二                      158 commits         █████░░░░░░░░░░░░░░░░░░░░   18.79 % 
-星期三                      61 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
+星期一                      94 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
+星期二                      158 commits         █████░░░░░░░░░░░░░░░░░░░░   18.76 % 
+星期三                      61 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.24 % 
 星期四                      25 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
 星期五                      42 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
-星期六                      172 commits         █████░░░░░░░░░░░░░░░░░░░░   20.45 % 
-星期日                      289 commits         █████████░░░░░░░░░░░░░░░░   34.36 % 
+星期六                      173 commits         █████░░░░░░░░░░░░░░░░░░░░   20.55 % 
+星期日                      289 commits         █████████░░░░░░░░░░░░░░░░   34.32 % 
 ```
 
 
@@ -50,43 +50,42 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Python                   2 hrs 2 mins        ██████████████░░░░░░░░░░░   56.55 % 
-Other                    46 mins             █████░░░░░░░░░░░░░░░░░░░░   21.28 % 
-Markdown                 27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
-CSV                      9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
-Git Config               7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
+Python                   2 hrs 2 mins        ██████████████████░░░░░░░   70.90 % 
+Markdown                 27 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
+CSV                      9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
+Git Config               7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
+JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
 
 🔥 编辑器: 
-VS Code                  2 hrs 7 mins        ███████████████░░░░░░░░░░   58.71 % 
-Opencode Cli             47 mins             ██████░░░░░░░░░░░░░░░░░░░   22.00 % 
-OpenCode                 41 mins             █████░░░░░░░░░░░░░░░░░░░░   19.29 % 
+VS Code                  1 hr 23 mins        ████████████░░░░░░░░░░░░░   48.24 % 
+Opencode Cli             47 mins             ███████░░░░░░░░░░░░░░░░░░   27.58 % 
+OpenCode                 41 mins             ██████░░░░░░░░░░░░░░░░░░░   24.18 % 
 
 💻 操作系统: 
-Windows                  3 hrs 36 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 52 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 10 mins (87.9%)
+⏱ AI Coding Time: 2 hrs 26 mins (84.83%)
 
 ✍️ 171 lines written by AI, 2 lines written by hand (98.84% AI-written)
 
-🔤 1,094,104 Input Tokens, 133,496 Output Tokens
+🔤 846,540 Input Tokens, 120,341 Output Tokens
 
-💵 $19.93 Estimated AI Cost This Week
+💵 $18.93 Estimated AI Cost This Week
 
-🧠 13 AI Sessions, 52 AI Prompts
+🧠 10 AI Sessions, 44 AI Prompts
 
 Opencode-Cli             80 lines            ███████████░░░░░░░░░░░░░░   45.71 % 
 MiMo                     74 lines            ███████████░░░░░░░░░░░░░░   42.29 % 
 GLM                      21 lines            ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 98.84% of written lines came from AI
-📝 Concise Prompter — average 134 characters per prompt
+📝 Concise Prompter — average 107 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 1.67% of changed lines were hand-edited
 ```
@@ -108,5 +107,5 @@ Inno Setup               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Rain-0x01-39/Rain-0x01-39/main/assets/bar_graph.png)
 
 
- Last Updated on 05/12/2026 01:15:07 UTC
+ Last Updated on 06/12/2026 00:28:58 UTC
 <!--END_SECTION:waka-->
