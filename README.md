@@ -1,6 +1,6 @@
-## 谁问你了？
+## 😴
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=ZCOOL+KuaiLe&pause=1000&color=39C5BB&width=435&lines=%E8%B0%81%E9%97%AE%E4%BD%A0%E4%BA%86%EF%BC%9F)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=ZCOOL+KuaiLe&pause=1000&color=39C5BB&width=435&lines=Hi.+Here+is+Rain-0x01.;We%E2%80%99re+preparing+some+unexpected+treats+for+you.;Just+a+moment...;It+is+coming...;%E5%96%B5%EF%BC%81;%F0%9F%98%8B)](https://git.io/typing-svg)
 
 ![GitHub Stats](./profile/stats.svg)
 
