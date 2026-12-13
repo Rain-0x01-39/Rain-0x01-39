@@ -13,7 +13,7 @@
 
 **🐱 我的 GitHub 数据** 
 
-> 📦  使用了 215.1 kB GitHub 存储空间 
+> 📦  使用了 215.2 kB GitHub 存储空间 
  > 
 > 🏆 207 个贡献，在 2026 年
  > 
@@ -50,13 +50,16 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-本周没有记录到任何活动
+Other                    3 mins              █████████░░░░░░░░░░░░░░░░   34.64 % 
+Python                   2 mins              ███████░░░░░░░░░░░░░░░░░░   29.82 % 
+Git Config               1 min               █████░░░░░░░░░░░░░░░░░░░░   18.58 % 
+TOML                     1 min               ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
 
 🔥 编辑器: 
-本周没有记录到任何活动
+VS Code                  9 mins              █████████████████████████   100.00 % 
 
 💻 操作系统: 
-本周没有记录到任何活动
+Windows                  9 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -82,5 +85,5 @@ Inno Setup               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Rain-0x01-39/Rain-0x01-39/main/assets/bar_graph.png)
 
 
- Last Updated on 12/12/2026 09:55:53 UTC
+ Last Updated on 13/12/2026 07:45:46 UTC
 <!--END_SECTION:waka-->
